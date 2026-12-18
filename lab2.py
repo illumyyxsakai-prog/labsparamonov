@@ -1,50 +1,27 @@
-def is_even(n):
-    if n % 2 == 0:
-        return True
-    else:
-        return False
-print(is_even(4))
-print(is_even(5))
+a = 17
+b = 5
 
-def max_of_three(a, b, c):
-    if a > b and a > c:
-        return a
-    elif b > a and b > c:
-        return b
-    else:
-        return c
-print(max_of_three(5, 8, 3))
+print(f"{a} + {b} = {a + b}")
+print(f"{a} - {b} = {a - b}")
+print(f"{a} * {b} = {a * b}")
+print(f"{a} / {b} = {a / b}")
+print(f"{a} // {b} = {a // b}")
+print(f"{a} % {b} = {a % b}")
+print(f"{a} ** {b} = {a ** b}")
 
-def repeat(text, n=2):
-    return text * n
-print(repeat("zxczxc"))
-print(repeat("zxc", 3))
+задание 2
 
-def calculator(a, b, operation):
-    if operation == "+":
-        return a + b
-    elif operation == "-":
-        return a - b
-    elif operation == "*":
-        return a * b
-    elif operation == "/":
-        if b == 0:
-            return "Ошибка"
-        return a / b
-print(calculator(5, 3, "+"))
-print(calculator(10, 0, "/"))
+age = 19
+has_passport = True
+is_banned = False
 
-def calculator(a, b, operation):
-    if operation == "+":
-        return a + b
-    elif operation == "-":
-        return a - b
-    elif operation == "*":
-        return a * b
-    elif operation == "/":
-        if b == 0:
-            return "Ошибка"
-        return a / b
-print(calculator(5, 3, "+"))
-print(calculator(10, 0, "/"))
-это функции
+result = age > 18 and has_passport and not is_banned
+print(result)
+
+задание 3
+
+x = 10 — начальное значение
+x += 5 — x - 10 + 5 = 15
+x *= 2 — x - 15 × 2 = 30
+x //= 3 — x - 30 // 3 = 10 (целочисленное деление, дробная часть отбрасывается)
+print(x) — выводит 10
